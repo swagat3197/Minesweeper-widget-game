@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1117"
+    android:fitsSystemWindows="true"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="8dp"
+        android:text="Minesweeper Widget"
+        android:textColor="#F8FAFC"
+        android:textSize="26sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:gravity="center"
+        android:lineSpacingExtra="4dp"
+        android:text="Play 6×6 Minesweeper directly on your Samsung Galaxy home screen.
+
+• First tap is always safe
+• Tap DIG / FLAG in the header to place flags
+• Tap a revealed number to chord when matching flags are placed
+• Zero background battery drain"
+        android:textColor="#94A3B8"
+        android:textSize="15sp" />
+
+    <Button
+        android:id="@+id/btn_pin_widget"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:background="@drawable/btn_mode_dig"
+        android:text="Add Widget to Home Screen"
+        android:textAllCaps="false"
+        android:textColor="#FFFFFF"
+        android:textSize="16sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        android:text="Or pinch/long-press your home screen → Widgets → Minesweeper Widget"
+        android:textColor="#64748B"
+        android:textSize="13sp" />
+
+</LinearLayout>

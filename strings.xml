@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Minesweeper Widget</string>
+    <string name="widget_description">Playable 6x6 Minesweeper right on your home screen. Tap the Dig/Flag button to switch modes.</string>
+</resources>
